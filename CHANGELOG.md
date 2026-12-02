@@ -6,6 +6,43 @@ Every Million Cloud test build, newest first. The latest APK is on the
 Million Cloud 每个测试版本的更新内容，最新的在最上面。最新的 APK 在
 [Releases 页面](https://github.com/sheng0716/million-cloud-releases/releases/latest)下载。
 
+## v1.3.0 (2026-12-02)
+
+### English
+
+Installs over v1.2.0, so you don't need to uninstall first.
+
+**New**
+- **Sales by agent**: an Overview / By agent switch at the top of the Sales tab lists each agent's net sales for
+  the period and what their customers owe today. The agents, plus "No agent" for invoices without one, add up to
+  net sales. Tap an agent for their own page: sales, receivable, monthly and daily sales, and their customers.
+  The switch appears only for companies that put agents on their invoices, and only for roles allowed to see
+  agent sales. **It will appear once our server is updated, with no new app version needed.**
+- **One day at a time** in By agent: tap the period at the top and choose Month, Year to date or Day. For a day,
+  the list shows each agent's sales on that day. A single day shows no change on last year.
+- **Daily Sales on an agent's page**: the same calendar as on the Overview, for that agent only. The days add up
+  to the agent's month.
+
+**Fixed**
+- After the app had been left for a while, the company list could show a server error until you tapped Try
+  again. It now reconnects by itself.
+
+### 中文
+
+可以直接覆盖安装在 v1.2.0 上，不用先卸载。
+
+**新功能**
+- **按 agent 查看销售**：Sales tab 顶部新增 Overview / By agent 切换，列出每个 agent 在所选期间的净销售额，以及他们的
+  客户今天还欠多少。各 agent 加上 "No agent"（没有指定 agent 的发票）等于净销售额。点一个 agent 进入他的页面：销售额、
+  应收款、月度和每日销售，以及他的客户。只有在发票上设有 agent 的公司、并且角色有权限查看 agent 销售的用户才会看到这个
+  切换。**服务器更新后就会出现，不需要再装新版本。**
+- **By agent 可以按单日查看**：点顶部的期间，选择 Month、Year to date 或 Day。选某一天时，列表显示每个 agent 当天的销售。
+  单日不显示与去年比较的增减。
+- **agent 页面新增 Daily Sales**：和 Overview 一样的日历，只显示这个 agent 的销售。每天加起来等于这个 agent 的整月销售。
+
+**修复**
+- App 放置一段时间后，公司列表可能会显示服务器错误，要点 Try again 才恢复。现在会自动重新连接。
+
 ## v1.2.0 (2026-11-27)
 
 ### English
