@@ -6,6 +6,25 @@ Every Million Cloud test build, newest first. The latest APK is on the
 Million Cloud 每个测试版本的更新内容，最新的在最上面。最新的 APK 在
 [Releases 页面](https://github.com/sheng0716/million-cloud-releases/releases/latest)下载。
 
+## v1.4.0 (2026-12-03)
+
+### English
+
+Installs over v1.3.0, so you don't need to uninstall first.
+
+**New**
+- **The app tells you about new versions** (Android): when a newer test build is out, the app says so when you
+  open it or come back to it, with a Download button. Tap Later to skip it; you can still get it from the menu
+  (⋮) at the top right, under "Update to …". You won't need to be told about new versions by hand any more.
+
+### 中文
+
+可以直接覆盖安装在 v1.3.0 上，不用先卸载。
+
+**新功能**
+- **App 会提醒你有新版本**（Android）：有新的测试版时，打开 App 或切回 App 就会提示，点 Download 下载。点 Later 可以先不
+  更新，之后也可以在右上角菜单（⋮）里点 "Update to …" 下载。以后有新版本不用再等人通知了。
+
 ## v1.3.0 (2026-12-02)
 
 ### English
