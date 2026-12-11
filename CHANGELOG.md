@@ -6,6 +6,27 @@ Every Million Cloud test build, newest first. The latest APK is on the
 Million Cloud 每个测试版本的更新内容，最新的在最上面。最新的 APK 在
 [Releases 页面](https://github.com/sheng0716/million-cloud-releases/releases/latest)下载。
 
+## v1.4.1 (2026-12-11)
+
+### English
+
+Installs over v1.4.0, so you don't need to uninstall first.
+
+**Changed**
+- **One phone or tablet per account**: signing in on another device signs the first one out. The first device
+  then shows "Signed in on another device" on its login screen. Logging in there again signs the other device out.
+- **Signing in on the app no longer signs you out of the website.** The website and the app each keep their own
+  sign-in.
+
+### 中文
+
+可以直接覆盖安装在 v1.4.0 上，不用先卸载。
+
+**改动**
+- **一个账号只能在一台手机或平板上登录**：在另一台设备登录后，原来那台会被登出，登录页上会显示
+  "Signed in on another device" 说明原因。在原来那台重新登录，另一台就会被登出。
+- **在 App 登录不会再把网页版登出。** 网页版和 App 各自保持登录。
+
 ## v1.4.0 (2026-12-03)
 
 ### English
